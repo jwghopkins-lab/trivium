@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-01",
+ "tiers": {
+  "broad": [
+   {
+    "id": "animals-wildlife",
+    "label": "Animals & Wildlife"
+   },
+   {
+    "id": "at-the-doctors",
+    "label": "At the Doctors"
+   },
+   {
+    "id": "sleep-and-dreams",
+    "label": "Sleep & Dreams"
+   }
+  ],
+  "mid": [
+   {
+    "id": "birds-birdwatching",
+    "label": "Birds & Birdwatching"
+   },
+   {
+    "id": "cheese",
+    "label": "Cheese"
+   },
+   {
+    "id": "mountains-climbing",
+    "label": "Mountains & Climbing"
+   }
+  ],
+  "niche": [
+   {
+    "id": "norse-mythology",
+    "label": "Norse Mythology"
+   },
+   {
+    "id": "robin-hood",
+    "label": "Robin Hood"
+   },
+   {
+    "id": "wild-west",
+    "label": "The Wild West"
+   }
+  ]
+ }
+}
