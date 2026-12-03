@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-03",
+ "tiers": {
+  "broad": [
+   {
+    "id": "airports",
+    "label": "Airports"
+   },
+   {
+    "id": "london-underground",
+    "label": "London Underground"
+   },
+   {
+    "id": "trains-railways",
+    "label": "Trains & Railways"
+   }
+  ],
+  "mid": [
+   {
+    "id": "aviation",
+    "label": "Aviation & Flight"
+   },
+   {
+    "id": "ocean-marine",
+    "label": "Ocean & Marine Life"
+   },
+   {
+    "id": "volcanoes",
+    "label": "Volcanoes"
+   }
+  ],
+  "niche": [
+   {
+    "id": "church-organs",
+    "label": "Church Organs"
+   },
+   {
+    "id": "indiana-jones",
+    "label": "Indiana Jones"
+   },
+   {
+    "id": "the-beatles",
+    "label": "The Beatles"
+   }
+  ]
+ }
+}
