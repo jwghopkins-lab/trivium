@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-07",
+ "tiers": {
+  "broad": [
+   {
+    "id": "babies-toddlers",
+    "label": "Babies & Toddlers"
+   },
+   {
+    "id": "the-library",
+    "label": "The Library"
+   },
+   {
+    "id": "weather-seasons",
+    "label": "Weather & Seasons"
+   }
+  ],
+  "mid": [
+   {
+    "id": "magic-illusion",
+    "label": "Magic & Illusion"
+   },
+   {
+    "id": "rugby",
+    "label": "Rugby"
+   },
+   {
+    "id": "snooker",
+    "label": "Snooker"
+   }
+  ],
+  "niche": [
+   {
+    "id": "ancient-rome",
+    "label": "Ancient Rome"
+   },
+   {
+    "id": "greek-mythology",
+    "label": "Greek Mythology"
+   },
+   {
+    "id": "roald-dahl",
+    "label": "Roald Dahl"
+   }
+  ]
+ }
+}
