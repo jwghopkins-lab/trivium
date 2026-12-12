@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-12",
+ "tiers": {
+  "broad": [
+   {
+    "id": "rubbish-recycling",
+    "label": "Rubbish & Recycling"
+   },
+   {
+    "id": "the-office",
+    "label": "The Office"
+   },
+   {
+    "id": "tools-diy",
+    "label": "Tools & DIY"
+   }
+  ],
+  "mid": [
+   {
+    "id": "caravans",
+    "label": "Caravans & Camping Holidays"
+   },
+   {
+    "id": "mushrooms-foraging",
+    "label": "Mushrooms & Foraging"
+   },
+   {
+    "id": "wine-vineyards",
+    "label": "Wine & Vineyards"
+   }
+  ],
+  "niche": [
+   {
+    "id": "harry-potter",
+    "label": "Harry Potter"
+   },
+   {
+    "id": "tanks-armour",
+    "label": "Tanks and Armour"
+   },
+   {
+    "id": "wild-west",
+    "label": "The Wild West"
+   }
+  ]
+ }
+}
