@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-13",
+ "tiers": {
+  "broad": [
+   {
+    "id": "buses-and-coaches",
+    "label": "Buses & Coaches"
+   },
+   {
+    "id": "emergency-services",
+    "label": "Emergency Services"
+   },
+   {
+    "id": "the-launderette",
+    "label": "The Launderette"
+   }
+  ],
+  "mid": [
+   {
+    "id": "beer-brewing",
+    "label": "Beer & Brewing"
+   },
+   {
+    "id": "cycling",
+    "label": "Cycling"
+   },
+   {
+    "id": "uk-sitcoms",
+    "label": "UK Sitcoms"
+   }
+  ],
+  "niche": [
+   {
+    "id": "bletchley-park",
+    "label": "Bletchley Park"
+   },
+   {
+    "id": "peter-pan",
+    "label": "Peter Pan"
+   },
+   {
+    "id": "the-titanic",
+    "label": "The Titanic"
+   }
+  ]
+ }
+}
