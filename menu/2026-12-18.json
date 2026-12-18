@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-18",
+ "tiers": {
+  "broad": [
+   {
+    "id": "food-drink",
+    "label": "Food & Drink"
+   },
+   {
+    "id": "house-home",
+    "label": "Around the House"
+   },
+   {
+    "id": "post-letters",
+    "label": "Post & Letters"
+   }
+  ],
+  "mid": [
+   {
+    "id": "cocktails-bars",
+    "label": "Cocktails & Bars"
+   },
+   {
+    "id": "herbs-spices",
+    "label": "Herbs & Spices"
+   },
+   {
+    "id": "the-circus",
+    "label": "The Circus"
+   }
+  ],
+  "niche": [
+   {
+    "id": "fairy-tales",
+    "label": "Fairy Tales"
+   },
+   {
+    "id": "the-hobbit",
+    "label": "The Hobbit"
+   },
+   {
+    "id": "thunderbirds",
+    "label": "Thunderbirds"
+   }
+  ]
+ }
+}
