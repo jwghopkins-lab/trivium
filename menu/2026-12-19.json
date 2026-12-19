@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-19",
+ "tiers": {
+  "broad": [
+   {
+    "id": "fruit-veg",
+    "label": "Fruit & Veg"
+   },
+   {
+    "id": "sandwiches",
+    "label": "Sandwiches"
+   },
+   {
+    "id": "things-that-beep",
+    "label": "Things That Beep"
+   }
+  ],
+  "mid": [
+   {
+    "id": "art-gallery",
+    "label": "At the Art Gallery"
+   },
+   {
+    "id": "maps-navigation",
+    "label": "Maps & Navigation"
+   },
+   {
+    "id": "pottery-ceramics",
+    "label": "Pottery & Ceramics"
+   }
+  ],
+  "niche": [
+   {
+    "id": "ancient-egypt",
+    "label": "Ancient Egypt"
+   },
+   {
+    "id": "canterbury-tales",
+    "label": "The Canterbury Tales"
+   },
+   {
+    "id": "dinosaurs",
+    "label": "Dinosaurs"
+   }
+  ]
+ }
+}
