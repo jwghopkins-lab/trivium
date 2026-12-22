@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-22",
+ "tiers": {
+  "broad": [
+   {
+    "id": "parties-celebrations",
+    "label": "Parties & Celebrations"
+   },
+   {
+    "id": "rivers-lakes",
+    "label": "Rivers & Lakes"
+   },
+   {
+    "id": "the-cinema",
+    "label": "At the Cinema"
+   }
+  ],
+  "mid": [
+   {
+    "id": "bees-beekeeping",
+    "label": "Bees & Beekeeping"
+   },
+   {
+    "id": "caravans",
+    "label": "Caravans & Camping Holidays"
+   },
+   {
+    "id": "video-games",
+    "label": "Video Games"
+   }
+  ],
+  "niche": [
+   {
+    "id": "alice-wonderland",
+    "label": "Alice in Wonderland"
+   },
+   {
+    "id": "ghosts-hauntings",
+    "label": "Ghosts & Hauntings"
+   },
+   {
+    "id": "stonehenge",
+    "label": "Stonehenge & Standing Stones"
+   }
+  ]
+ }
+}
