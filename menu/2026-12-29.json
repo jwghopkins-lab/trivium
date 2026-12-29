@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-29",
+ "tiers": {
+  "broad": [
+   {
+    "id": "picnics",
+    "label": "Picnics"
+   },
+   {
+    "id": "sunday-roast",
+    "label": "The Sunday Roast"
+   },
+   {
+    "id": "the-office",
+    "label": "The Office"
+   }
+  ],
+  "mid": [
+   {
+    "id": "horses-riding",
+    "label": "Horses & Riding"
+   },
+   {
+    "id": "perfume-scent",
+    "label": "Perfume & Scent"
+   },
+   {
+    "id": "sailing-boats",
+    "label": "Sailing & Boats"
+   }
+  ],
+  "niche": [
+   {
+    "id": "bletchley-park",
+    "label": "Bletchley Park"
+   },
+   {
+    "id": "the-blitz",
+    "label": "The Blitz"
+   },
+   {
+    "id": "winnie-the-pooh",
+    "label": "Winnie-the-Pooh"
+   }
+  ]
+ }
+}
