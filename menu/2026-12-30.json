@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-30",
+ "tiers": {
+  "broad": [
+   {
+    "id": "the-dentist",
+    "label": "At the Dentist"
+   },
+   {
+    "id": "tools-diy",
+    "label": "Tools & DIY"
+   },
+   {
+    "id": "transport-travel",
+    "label": "Getting Around"
+   }
+  ],
+  "mid": [
+   {
+    "id": "orchards-cider",
+    "label": "Orchards & Cider"
+   },
+   {
+    "id": "silly-english-things",
+    "label": "Silly English Things"
+   },
+   {
+    "id": "taylor-swift",
+    "label": "Taylor Swift"
+   }
+  ],
+  "niche": [
+   {
+    "id": "chess",
+    "label": "Chess"
+   },
+   {
+    "id": "enid-blyton",
+    "label": "Enid Blyton"
+   },
+   {
+    "id": "the-domesday-book",
+    "label": "The Domesday Book"
+   }
+  ]
+ }
+}
