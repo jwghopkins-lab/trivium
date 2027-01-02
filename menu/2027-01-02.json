@@ -1,0 +1,47 @@
+{
+ "date": "2027-01-02",
+ "tiers": {
+  "broad": [
+   {
+    "id": "breakfast",
+    "label": "Breakfast"
+   },
+   {
+    "id": "capital-cities",
+    "label": "Capital Cities"
+   },
+   {
+    "id": "phones-and-apps",
+    "label": "Phones & Apps"
+   }
+  ],
+  "mid": [
+   {
+    "id": "puppetry",
+    "label": "Puppets & Punch and Judy"
+   },
+   {
+    "id": "weddings",
+    "label": "Weddings"
+   },
+   {
+    "id": "whisky-distilling",
+    "label": "Whisky & Distilling"
+   }
+  ],
+  "niche": [
+   {
+    "id": "julia-donaldson",
+    "label": "Julia Donaldson"
+   },
+   {
+    "id": "king-arthur",
+    "label": "King Arthur & Camelot"
+   },
+   {
+    "id": "the-moon-landings",
+    "label": "The Moon Landings"
+   }
+  ]
+ }
+}
